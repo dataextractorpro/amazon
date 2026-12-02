@@ -1,0 +1,1 @@
+{"name":"amazon-product-exporter","version":"1.0.0","private":true,"scripts":{"start":"node export.js"},"engines":{"node":">=20"}}
